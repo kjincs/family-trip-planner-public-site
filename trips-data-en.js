@@ -98,7 +98,7 @@ window.FAMILY_TRIPS_EN.push(...[
     "id": "texas-thanksgiving-2026",
     "language": "en",
     "destination": "Dallas & San Antonio, Texas",
-    "status": "Planned",
+    "status": "Completed",
     "season": "Fall",
     "holiday": "Thanksgiving",
     "name": "Thanksgiving 2026: Dallas and San Antonio",

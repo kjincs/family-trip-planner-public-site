@@ -239,7 +239,7 @@ window.FAMILY_TRIPS = [
     "name": "2026 感恩节 Dallas · San Antonio 双家庭 Road Trip",
     "destination": "Dallas & San Antonio, Texas",
     "country": "Texas",
-    "status": "计划中",
+    "status": "已完成",
     "season": "秋季",
     "holiday": "感恩节",
     "months": "2026 年 11 月 22–28 日（周日至周六）；虾米家 11/20 起在 Dallas",
